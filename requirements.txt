@@ -1,0 +1,3 @@
+cea==3.3.4
+numpy>=2
+pyinstaller==6.22.3
